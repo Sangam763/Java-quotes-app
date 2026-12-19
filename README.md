@@ -36,11 +36,11 @@ This project is a simple Java-based HTTP server that serves random motivational 
 ### Running with Docker
 1. Build the Docker image:
    ```sh
-   docker build -t java-quotes-image .
+   docker build -t java-quotes-image:latest .
    ```
 2. Run the container:
    ```sh
-   docker run -p 8000:8000 java-quotes-quotes-image
+   docker run -p 8000:8000 --name java-quotes-app java-quotes-image:latest
    ```
 3. Access the API at `http://localhost:8000/`.
 
