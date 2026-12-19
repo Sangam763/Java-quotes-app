@@ -18,7 +18,7 @@ This project is a simple Java-based HTTP server that serves random motivational 
 ### Running Locally
 1. Clone the repository:
    ```sh
-   git clone https://github.com/LondheShubham153/java-quotes-app.git
+   git clone https://github.com/Sangam763/Java-quotes-app.git
    cd java-quotes-app
    ```
 2. Ensure `quotes.txt` exists in the project directory and contains quotes (one per line).
@@ -36,11 +36,11 @@ This project is a simple Java-based HTTP server that serves random motivational 
 ### Running with Docker
 1. Build the Docker image:
    ```sh
-   docker build -t motivational-quotes-api .
+   docker build -t java-quotes-image .
    ```
 2. Run the container:
    ```sh
-   docker run -p 8000:8000 motivational-quotes-api
+   docker run -p 8000:8000 java-quotes-quotes-image
    ```
 3. Access the API at `http://localhost:8000/`.
 
